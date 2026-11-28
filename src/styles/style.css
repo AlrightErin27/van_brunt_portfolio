@@ -3,163 +3,147 @@
    ========================================================= */
 
 :root {
-	/* -----------------------------------------------------
+  /* -----------------------------------------------------
 	   FONT
 	   ----------------------------------------------------- */
 
-	--font-primary:
-		"Inter",
-		-apple-system,
-		BlinkMacSystemFont,
-		"Segoe UI",
-		Helvetica,
-		Arial,
-		sans-serif;
+  --font-primary:
+    "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial,
+    sans-serif;
 
-
-	/* -----------------------------------------------------
+  /* -----------------------------------------------------
 	   COLORS
 	   ----------------------------------------------------- */
 
-	/* Core backgrounds */
-	--color-bg: #0d0f10;
-	--color-surface: #131517;
-	--color-surface-elevated: #191c1f;
+  /* Core backgrounds */
+  --color-bg: #0d0f10;
+  --color-surface: #131517;
+  --color-surface-elevated: #191c1f;
 
-	/*
+  /*
 	   Decorative borders may be subtle.
 	   Do not use --color-border as the sole visual indicator
 	   of an interactive control.
 	*/
-	--color-border: #3b3f43;
+  --color-border: #3b3f43;
 
-	/*
+  /*
 	   Strong enough for meaningful UI boundaries
 	   across our dark surfaces.
 	*/
-	--color-border-strong: #686e74;
+  --color-border-strong: #686e74;
 
-	/* Text */
-	--color-text: #f4f1ea;
-	--color-text-secondary: #d5d0c8;
-	--color-text-muted: #b8bec4;
+  /* Text */
+  --color-text: #f4f1ea;
+  --color-text-secondary: #d5d0c8;
+  --color-text-muted: #b8bec4;
 
-	/* Primary accent */
-	--color-accent: #d7ff3f;
-	--color-accent-hover: #e7ff4f;
+  /* Primary accent */
+  --color-accent: #d7ff3f;
+  --color-accent-hover: #e7ff4f;
 
-	/* Links */
-	--color-link: #f4f1ea;
-	--color-link-hover: #d7ff3f;
+  /* Links */
+  --color-link: #f4f1ea;
+  --color-link-hover: #d7ff3f;
 
-	/* Focus */
-	--color-focus: #e7ff4f;
+  /* Focus */
+  --color-focus: #e7ff4f;
 
-	/* Selection */
-	--color-selection-bg: #d7ff3f;
-	--color-selection-text: #0d0f10;
+  /* Selection */
+  --color-selection-bg: #d7ff3f;
+  --color-selection-text: #0d0f10;
 
-
-	/* -----------------------------------------------------
+  /* -----------------------------------------------------
 	   TYPOGRAPHY SCALE
 	   ----------------------------------------------------- */
 
-	--text-xs: 0.875rem;
-	--text-sm: 1rem;
-	--text-base: 1rem;
-	--text-md: 1.125rem;
-	--text-lg: 1.25rem;
-	--text-xl: 1.5rem;
-	--text-2xl: 2rem;
-	--text-3xl: 2.75rem;
+  --text-xs: 0.875rem;
+  --text-sm: 1rem;
+  --text-base: 1rem;
+  --text-md: 1.125rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 2rem;
+  --text-3xl: 2.75rem;
 
-	/* Large editorial display text */
-	--text-display: clamp(3.5rem, 7vw, 7.5rem);
+  /* Large editorial display text */
+  --text-display: clamp(3.5rem, 7vw, 7.5rem);
 
-
-	/* -----------------------------------------------------
+  /* -----------------------------------------------------
 	   FONT WEIGHTS
 	   ----------------------------------------------------- */
 
-	--weight-light: 300;
-	--weight-regular: 400;
-	--weight-medium: 500;
-	--weight-semibold: 600;
+  --weight-light: 300;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
 
-
-	/* -----------------------------------------------------
+  /* -----------------------------------------------------
 	   LINE HEIGHTS
 	   ----------------------------------------------------- */
 
-	--line-height-tight: 1;
-	--line-height-heading: 1.1;
-	--line-height-body: 1.6;
+  --line-height-tight: 1;
+  --line-height-heading: 1.1;
+  --line-height-body: 1.6;
 
-
-	/* -----------------------------------------------------
+  /* -----------------------------------------------------
 	   LETTER SPACING
 	   ----------------------------------------------------- */
 
-	--tracking-tight: -0.03em;
-	--tracking-normal: 0;
-	--tracking-wide: 0.08em;
-	--tracking-wider: 0.16em;
+  --tracking-tight: -0.03em;
+  --tracking-normal: 0;
+  --tracking-wide: 0.08em;
+  --tracking-wider: 0.16em;
 
-
-	/* -----------------------------------------------------
+  /* -----------------------------------------------------
 	   SPACING SCALE
 	   ----------------------------------------------------- */
 
-	--space-1: 0.25rem;
-	--space-2: 0.5rem;
-	--space-3: 0.75rem;
-	--space-4: 1rem;
-	--space-5: 1.5rem;
-	--space-6: 2rem;
-	--space-7: 3rem;
-	--space-8: 4rem;
-	--space-9: 6rem;
-	--space-10: 8rem;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --space-9: 6rem;
+  --space-10: 8rem;
 
-
-	/* -----------------------------------------------------
+  /* -----------------------------------------------------
 	   LAYOUT
 	   ----------------------------------------------------- */
 
-	--content-max-width: 90rem;
+  --content-max-width: 90rem;
 
-/* Keeps long-form text at a comfortable reading width
+  /* Keeps long-form text at a comfortable reading width
    and helps support WCAG 1.4.8 line-length guidance. */
---text-max-width: 68ch;
+  --text-max-width: 68ch;
 
-	--page-padding: clamp(1.25rem, 4vw, 4rem);
+  --page-padding: clamp(1.25rem, 4vw, 4rem);
 
-
-	/* -----------------------------------------------------
+  /* -----------------------------------------------------
 	   INTERACTION
 	   ----------------------------------------------------- */
 
-	/* AAA target-size goal */
-	--target-size-min: 2.75rem;
+  /* AAA target-size goal */
+  --target-size-min: 2.75rem;
 
-
-	/* -----------------------------------------------------
+  /* -----------------------------------------------------
 	   BORDERS
 	   ----------------------------------------------------- */
 
-	--border-width: 1px;
-	--border-radius-sm: 0.25rem;
-	--border-radius-md: 0.5rem;
+  --border-width: 1px;
+  --border-radius-sm: 0.25rem;
+  --border-radius-md: 0.5rem;
 
-
-	/* -----------------------------------------------------
+  /* -----------------------------------------------------
 	   FOCUS
 	   ----------------------------------------------------- */
 
-	--focus-width: 0.1875rem;
-	--focus-offset: 0.25rem;
+  --focus-width: 0.1875rem;
+  --focus-offset: 0.25rem;
 }
-
 
 /* =========================================================
    RESET
@@ -168,37 +152,36 @@
 *,
 *::before,
 *::after {
-	box-sizing: border-box;
+  box-sizing: border-box;
 }
 
 html {
-    font-family: var(--font-primary);
-    background-color: var(--color-bg);
-    color: var(--color-text);
+  font-family: var(--font-primary);
+  background-color: var(--color-bg);
+  color: var(--color-text);
 
-    /* Respect the user's browser text-size preferences */
-    -webkit-text-size-adjust: 100%;
-    text-size-adjust: 100%;
+  /* Respect the user's browser text-size preferences */
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
 }
 
 body {
-    min-block-size: 100svh;
-    margin: 0;
-    display: grid;
-    grid-template-rows:
-        auto
-        1fr
-        auto;
-    background-color: var(--color-bg);
-    color: var(--color-text);
-    font-family: var(--font-primary);
-    font-size: var(--text-md);
-    font-weight: var(--weight-regular);
-    line-height: var(--line-height-body);
-    text-rendering: optimizeLegibility;
-    overflow-wrap: break-word;
+  min-block-size: 100svh;
+  margin: 0;
+  display: grid;
+  grid-template-rows:
+    auto
+    1fr
+    auto;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-primary);
+  font-size: var(--text-md);
+  font-weight: var(--weight-regular);
+  line-height: var(--line-height-body);
+  text-rendering: optimizeLegibility;
+  overflow-wrap: break-word;
 }
-
 
 /* =========================================================
    MEDIA
@@ -208,14 +191,13 @@ img,
 picture,
 svg,
 canvas {
-	display: block;
-	max-width: 100%;
+  display: block;
+  max-width: 100%;
 }
 
 img {
-	height: auto;
+  height: auto;
 }
-
 
 /* =========================================================
    FORM ELEMENTS
@@ -225,9 +207,8 @@ button,
 input,
 textarea,
 select {
-	font: inherit;
+  font: inherit;
 }
-
 
 /* =========================================================
    TYPOGRAPHY
@@ -240,7 +221,7 @@ h4,
 h5,
 h6,
 p {
-	margin-block-start: 0;
+  margin-block-start: 0;
 }
 
 h1,
@@ -249,43 +230,38 @@ h3,
 h4,
 h5,
 h6 {
-	color: var(--color-text);
-	font-weight: var(--weight-regular);
-	line-height: var(--line-height-heading);
+  color: var(--color-text);
+  font-weight: var(--weight-regular);
+  line-height: var(--line-height-heading);
 }
 
 p {
-	max-width: var(--text-max-width);
+  max-width: var(--text-max-width);
 }
-
 
 /* =========================================================
    LINKS
    ========================================================= */
 
 a {
-	color: var(--color-link);
-	text-decoration-line: underline;
-	text-decoration-thickness: 0.08em;
-	text-underline-offset: 0.2em;
+  color: var(--color-link);
+  text-decoration-line: underline;
+  text-decoration-thickness: 0.08em;
+  text-underline-offset: 0.2em;
 }
 
 a:hover {
-	color: var(--color-link-hover);
+  color: var(--color-link-hover);
 }
-
 
 /* =========================================================
    KEYBOARD FOCUS
    ========================================================= */
 
 :focus-visible {
-	outline:
-		var(--focus-width)
-		solid
-		var(--color-focus);
+  outline: var(--focus-width) solid var(--color-focus);
 
-	outline-offset: var(--focus-offset);
+  outline-offset: var(--focus-offset);
 }
 
 /* =========================================================
@@ -293,10 +269,9 @@ a:hover {
    ========================================================= */
 
 ::selection {
-	background-color: var(--color-selection-bg);
-	color: var(--color-selection-text);
+  background-color: var(--color-selection-bg);
+  color: var(--color-selection-text);
 }
-
 
 /* =========================================================
    ACCESSIBILITY UTILITIES
@@ -312,68 +287,90 @@ a:hover {
    ========================================================= */
 
 .visually-hidden {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    padding: 0;
-    margin: -1px;
-    overflow: hidden;
-    clip: rect(0, 0, 0, 0);
-    white-space: nowrap;
-    border: 0;
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
 }
-
 
 /* =========================================================
    ANCHOR TARGETS
    ========================================================= */
 
 :target {
-    scroll-margin-block-start: 6rem;
+  scroll-margin-block-start: 6rem;
 }
-
 
 /*
    Skip link remains offscreen until focused.
 */
+/* =========================================================
+   SKIP LINK
+   ========================================================= */
 
 .skip-link {
-	position: absolute;
-	top: var(--space-4);
-	left: var(--space-4);
-	z-index: 1000;
+  position: absolute;
+  top: var(--space-4);
+  left: var(--space-4);
+  z-index: 1000;
 
-	display: inline-flex;
-	align-items: center;
+  display: inline-flex;
+  align-items: center;
 
-	min-block-size: var(--target-size-min);
-	padding: var(--space-3) var(--space-4);
+  min-block-size: var(--target-size-min);
+  padding: var(--space-3) var(--space-4);
 
-	background-color: var(--color-accent);
-	color: var(--color-bg);
+  background-color: var(--color-accent);
+  color: var(--color-bg);
 
-	font-weight: var(--weight-semibold);
-	text-decoration: none;
+  font-weight: var(--weight-semibold);
+  text-decoration: none;
 
-	transform: translateY(-200%);
+  transform: translateY(-200%);
+}
+
+/* Reserve a separate grid row when the skip link is focused. */
+
+body:has(> .skip-link:focus) {
+  grid-template-rows:
+    auto
+    auto
+    1fr
+    auto;
 }
 
 .skip-link:focus {
-	transform: translateY(0);
-	color: var(--color-bg);
+  position: static;
+  transform: none;
+
+  justify-self: start;
+
+  margin: var(--space-2) var(--page-padding);
+
+  max-inline-size: calc(100% - (var(--page-padding) * 2));
+
+  padding: var(--space-3) var(--space-3);
+
+  font-size: var(--text-xs);
+  line-height: 1.3;
+
+  color: var(--color-bg);
 }
-
-
 /*
    reduced-motion baseline
 */
 @media (prefers-reduced-motion: reduce) {
-    *,
-    *::before,
-    *::after {
-        scroll-behavior: auto !important;
-        animation-duration: 0.01ms !important;
-        animation-iteration-count: 1 !important;
-        transition-duration: 0.01ms !important;
-    }
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }

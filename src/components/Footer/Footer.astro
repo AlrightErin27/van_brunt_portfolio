@@ -1,94 +1,71 @@
 ---
-
 import {
-	EnvelopeSimpleIcon,
-	LinkedinLogoIcon,
-	PersonArmsSpreadIcon,
+  EnvelopeSimpleIcon,
+  LinkedinLogoIcon,
+  PersonArmsSpreadIcon,
 } from "@phosphor-icons/react/ssr";
 
 import "./Footer.css";
 
 const emailAddress = "erinmontybruce@gmail.com";
 const linkedinUrl = "https://www.linkedin.com/in/erin-van-brunt/";
-
 ---
 
 <footer class="site-footer">
-	<div class="footer__inner">
-		<div class="footer__statement">
-			<span
-				class="footer__icon-frame"
-				aria-hidden="true"
-			>
-				<PersonArmsSpreadIcon
-					className="footer__accessibility-icon"
-					size={26}
-					weight="regular"
-					color="currentColor"
-					aria-hidden={true}
-					focusable={false}
-				/>
-			</span>
+  <div class="footer__inner">
+    <div class="footer__statement">
+      <span class="footer__icon-frame" aria-hidden="true">
+        <PersonArmsSpreadIcon
+          className="footer__accessibility-icon"
+          size={26}
+          weight="regular"
+          color="currentColor"
+          aria-hidden={true}
+          focusable={false}
+        />
+      </span>
 
-			<p class="footer__message">
-				Accessibility is not a feature.
-				<span>It’s the foundation.</span>
-			</p>
-		</div>
+      <p class="footer__message">
+        Accessibility is not a feature.
+        <span>It’s the foundation.</span>
+      </p>
+    </div>
 
-		<div class="footer__actions">
-			<a
-				class="footer__linkedin"
-				href={linkedinUrl}
-			>
-				<LinkedinLogoIcon
-					className="footer__linkedin-icon"
-					size={22}
-					weight="regular"
-					color="currentColor"
-					aria-hidden={true}
-					focusable={false}
-				/>
+    <div class="footer__actions">
+      <a class="footer__linkedin" href={linkedinUrl}>
+        <LinkedinLogoIcon
+          className="footer__linkedin-icon"
+          size={22}
+          weight="regular"
+          color="currentColor"
+          aria-hidden={true}
+          focusable={false}
+        />
 
-				<span>LinkedIn</span>
-						<span
-					class="footer__contact-arrow"
-					aria-hidden="true"
-				>
-					→
-				</span>
-			</a>
+        <span>LinkedIn</span>
+        <span class="footer__contact-arrow" aria-hidden="true">
+          →
+        </span>
+      </a>
 
-			<a
-				class="footer__contact"
-				href={`mailto:${emailAddress}`}
-			>
-				<EnvelopeSimpleIcon
-					className="footer__contact-icon"
-					size={22}
-					weight="regular"
-					color="currentColor"
-					aria-hidden={true}
-					focusable={false}
-				/>
-
-				<span>
-					Email me
-
-					<span class="visually-hidden">
-						, Erin Van Brunt
-					</span>
-				</span>
-
-				<span
-					class="footer__contact-arrow"
-					aria-hidden="true"
-				>
-					→
-				</span>
-			</a>
-
-
-		</div>
-	</div>
+      <a
+        class="footer__contact"
+        href={`mailto:${emailAddress}`}
+        aria-label="Email me, Erin Van Brunt"
+      >
+        <EnvelopeSimpleIcon
+          className="footer__contact-icon"
+          size={22}
+          weight="regular"
+          color="currentColor"
+          aria-hidden={true}
+          focusable={false}
+        />
+        <span>Email me</span>
+        <span class="footer__contact-arrow" aria-hidden="true">
+          →
+        </span>
+      </a>
+    </div>
+  </div>
 </footer>

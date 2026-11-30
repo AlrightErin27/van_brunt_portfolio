@@ -103,7 +103,8 @@ export const audits: Audit[] = [
         description:
           "Consolidated results, methodology, observations, and final assessment.",
         pageCount: 4,
-        pdfHref: "/audits/evb-portfolio/EvbPortfolioAccessibilityAudit.pdf",
+        pdfHref:
+          "/audits/evb-portfolio/HomePg/EvbPortfolioAccessibilityAudit.pdf",
       },
 
       /* HOME — SUPPORTING EVALUATIONS */
@@ -115,7 +116,8 @@ export const audits: Audit[] = [
         description:
           "Manual keyboard navigation, focus order, activation, skip links, and keyboard operability.",
         pageCount: 2,
-        pdfHref: "/audits/evb-portfolio/EvbPortfolioKeyboardEvaluation.pdf",
+        pdfHref:
+          "/audits/evb-portfolio/HomePg/EvbPortfolioKeyboardEvaluation.pdf",
       },
 
       {
@@ -125,7 +127,8 @@ export const audits: Audit[] = [
         description:
           "Document structure, landmarks, headings, accessible names, ARIA, and accessibility-tree inspection.",
         pageCount: 3,
-        pdfHref: "/audits/evb-portfolio/EvbPortfolioSemanticEvaluation.pdf",
+        pdfHref:
+          "/audits/evb-portfolio/HomePg/EvbPortfolioSemanticEvaluation.pdf",
       },
 
       {
@@ -136,7 +139,7 @@ export const audits: Audit[] = [
           "Color contrast, responsive behavior, zoom, text spacing, pointer interactions, and Safari with VoiceOver.",
         pageCount: 4,
         pdfHref:
-          "/audits/evb-portfolio/EvbPortfolioVisualAccessibilityEvaluation.pdf",
+          "/audits/evb-portfolio/HomePg/EvbPortfolioVisualAccessibilityEvaluation.pdf",
       },
 
       {
@@ -146,7 +149,8 @@ export const audits: Audit[] = [
         description:
           "Playwright and axe-core automated testing, rule-level results, and documented observations.",
         pageCount: 3,
-        pdfHref: "/audits/evb-portfolio/EvbPortfolioAutomatedEvaluation.pdf",
+        pdfHref:
+          "/audits/evb-portfolio/HomePg/EvbPortfolioAutomatedEvaluation.pdf",
       },
     ],
 

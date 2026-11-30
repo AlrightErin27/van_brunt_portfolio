@@ -76,58 +76,56 @@ const audits: Audit[] = [
       </div>
 
       <ul class="audits-grid">
-        {
-          audits.map((audit, index) => {
-            const auditNumber = String(index + 1).padStart(2, "0");
+        {audits.map((audit, index) => {
+          const auditNumber = String(index + 1).padStart(2, "0");
 
-            const titleId = `audit-${index + 1}-title`;
+          const titleId = `audit-${index + 1}-title`;
 
-            return (
-              <li class="audit-card">
-                <article class="audit-card__article" aria-labelledby={titleId}>
-                  <a
-                    class="audit-card__surface audit-card__surface--link"
-                    href={audit.href}
-                    aria-label={`View audit: ${audit.title}`}
+          return (
+            <li class="audit-card">
+              <article class="audit-card__article" aria-labelledby={titleId}>
+                <a
+                  class="audit-card__surface audit-card__surface--link"
+                  href={audit.href}
+                  aria-label={`View audit: ${audit.title}`}
+                >
+                  <div
+                    class:list={[
+                      "audit-card__visual",
+                      { "audit-card__visual--image": !!audit.img },
+                    ]}
+                    aria-hidden="true"
                   >
-                    <div
-                      class:list={[
-                        "audit-card__visual",
-                        { "audit-card__visual--image": !!audit.img },
-                      ]}
-                      aria-hidden="true"
-                    >
-                      {audit.img && (
-                        <img
-                          class="audit-card__image"
-                          src={audit.img.src}
-                          width={audit.img.width}
-                          height={audit.img.height}
-                          alt=""
-                          loading="lazy"
-                        />
-                      )}
+                    {audit.img && (
+                      <img
+                        class="audit-card__image"
+                        src={audit.img.src}
+                        width={audit.img.width}
+                        height={audit.img.height}
+                        alt=""
+                        loading="lazy"
+                      />
+                    )}
 
-                      <span class="audit-card__number">{auditNumber}</span>
-                    </div>
+                    <span class="audit-card__number">{auditNumber}</span>
+                  </div>
 
-                    <div class="audit-card__body">
-                      <p class="audit-card__label">{audit.label}</p>
+                  <div class="audit-card__body">
+                    <p class="audit-card__label">{audit.label}</p>
 
-                      <h3 id={titleId} class="audit-card__title">
-                        {audit.title}
-                      </h3>
+                    <h3 id={titleId} class="audit-card__title">
+                      {audit.title}
+                    </h3>
 
-                      <p class="audit-card__description">{audit.description}</p>
+                    <p class="audit-card__description">{audit.description}</p>
 
-                      <div class="audit-card__action" />
-                    </div>
-                  </a>
-                </article>
-              </li>
-            );
-          })
-        }
+                    <div class="audit-card__action" />
+                  </div>
+                </a>
+              </article>
+            </li>
+          );
+        })}
       </ul>
     </section>
   </div>
